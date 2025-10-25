@@ -1,0 +1,21 @@
+{
+    "name": "shklyarik/psa-mailer",
+    "description": "Mail client for PSA Framework",
+    "type": "library",
+    "require": {
+        "phpmailer/phpmailer": "^7.0.0"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Psa\\Mailer\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Pavel Shklyarik",
+            "email": "shklyarik.pavel@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev"
+}
