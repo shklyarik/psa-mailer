@@ -161,6 +161,28 @@ class MailBuilder
     }
 
     /**
+     * Set the X-Mailer header for the email.
+     *
+     * @param string $name The X-Mailer header value
+     * @return self Returns this instance for method chaining
+     */
+    public function xMailer(string $name)
+    {
+        $this->mail->XMailer = $name;
+        return $this;
+    }
+
+    /**
+     * Get the underlying PHPMailer instance.
+     *
+     * @return PHPMailer The PHPMailer instance
+     */
+    public function mailer(): PHPMailer
+    {
+        return $this->mail;
+    }
+
+    /**
      * Send the email.
      *
      * @return bool True if the email was sent successfully, false otherwise
